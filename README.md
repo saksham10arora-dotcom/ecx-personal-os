@@ -39,7 +39,6 @@ The career skills are written for one person's situation (a student in India app
 - `hooks/inbox_nudge.sh`: tells the agent at session start when the vault inbox has files to sort (`SessionStart`).
 - `hooks/archive_now.sh`: archives the session buffer when a session stops (`Stop`).
 - `tools/watch-notes/`: the video-notes helper (`pip install -r tools/watch-notes/requirements.txt`).
-- `tools/vault-search/`: the older ChromaDB + LightRAG + CLIP search stack. ECX now recommends plain markdown, with qmd for search.
 - `tools/jobs/tracker_staleness.py`: warns when tracker files go stale.
 
 ## License
